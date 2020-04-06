@@ -20,7 +20,7 @@ in the server console: "op MistressRana" will make player MistressRana an op.
 
 COMMANDS:
 
-the config file can be edited directly through in-game commands.
+the config file can be edited directly through in-game commands in real time.
 
 mmset (mob name) (boolean value)
 
