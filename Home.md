@@ -22,7 +22,7 @@ COMMANDS:
 
 the config file can be edited directly through in-game commands.
 
-mmset <mob name> <boolean value>
+mmset (mob name) (boolean value)
 
 for example,
 "mmset creeper false" will update the config file and all creepers on the server will be immediately deleted and creepers will not spawn.
